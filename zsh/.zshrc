@@ -68,3 +68,5 @@ fi
 # --------------------------------------------------
 [ -f "$HOME/.zshrc.local" ] && . "$HOME/.zshrc.local"
 
+# Tailscale
+echo 'alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"' >> ~/.zshrcalias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"

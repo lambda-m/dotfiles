@@ -9,3 +9,6 @@ shell/.local/bin/claude
 
 # Emacs keeps all state (elpa, eln-cache, custom.el, ...) in ~/.local/state/emacs,
 # see emacs/.config/emacs/init.el. Nothing under emacs/ should ever be generated.
+
+# Wallpaper staging area: candidates are downloaded here, picks get moved to wallpapers/<Collection>/.
+wallpapers/_inbox/
