@@ -3,6 +3,18 @@
   "lines": [
     [
       {
+        "id": "h1",
+        "type": "custom-command",
+        "commandPath": "~/.config/ccstatusline/host.sh",
+        "timeout": 1000,
+        "preserveColors": true
+      },
+      {
+        "id": "h5",
+        "type": "separator",
+        "color": "hex:4C566A"
+      },
+      {
         "id": "1",
         "type": "model",
         "color": "hex:88C0D0",
@@ -15,10 +27,36 @@
         "color": "hex:4C566A"
       },
       {
+        "id": "e1",
+        "type": "thinking-effort",
+        "color": "hex:B48EAD",
+        "rawValue": true
+      },
+      {
+        "id": "e2",
+        "type": "separator",
+        "color": "hex:4C566A"
+      },
+      {
         "id": "3",
         "type": "session-usage",
         "color": "hex:8FBCBB",
         "rawValue": false
+      },
+      {
+        "id": "r1i",
+        "type": "custom-text",
+        "customText": "  ",
+        "color": "hex:4C566A"
+      },
+      {
+        "id": "r1",
+        "type": "reset-timer",
+        "color": "hex:4C566A",
+        "rawValue": true,
+        "metadata": {
+          "compact": "true"
+        }
       },
       {
         "id": "4",
@@ -32,6 +70,21 @@
         "rawValue": false
       },
       {
+        "id": "r2i",
+        "type": "custom-text",
+        "customText": "  ",
+        "color": "hex:4C566A"
+      },
+      {
+        "id": "r2",
+        "type": "weekly-reset-timer",
+        "color": "hex:4C566A",
+        "rawValue": true,
+        "metadata": {
+          "compact": "true"
+        }
+      },
+      {
         "id": "6",
         "type": "separator",
         "color": "hex:4C566A"
@@ -43,13 +96,8 @@
         "rawValue": false
       },
       {
-        "id": "8",
+        "id": "h4",
         "type": "flex-separator"
-      },
-      {
-        "id": "9",
-        "type": "custom-text",
-        "color": "hex:A3BE8C"
       },
       {
         "id": "10",
@@ -62,6 +110,12 @@
         "type": "git-changes",
         "color": "hex:BF616A",
         "rawValue": true
+      },
+      {
+        "id": "g1",
+        "type": "git-ahead-behind",
+        "color": "hex:EBCB8B",
+        "rawValue": false
       }
     ]
   ],
