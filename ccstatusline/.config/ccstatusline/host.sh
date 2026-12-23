@@ -21,6 +21,7 @@ palette="11;92;173 26;127;55 102;57;186 154;74;0 207;34;46 14;116;144 168;42;112
 # Pin a colour per machine here if two hosts hash to the same one (1-7).
 case "$host" in
   AirBook) n=1 ;;
+  dev-vm-beelink) n=2 ;;  # hashes to 1, same blue as AirBook
   *) n=$(( $(printf %s "$host" | cksum | cut -d' ' -f1) % 7 + 1 )) ;;
 esac
 rgb=$(echo "$palette" | cut -d' ' -f"$n")

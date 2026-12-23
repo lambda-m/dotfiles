@@ -249,7 +249,7 @@ cd ~/dotfiles &amp;&amp; git pull &amp;&amp; ./bootstrap.sh
 
 # from then on, everywhere
 dots sync</code></pre>
-  <p><code>bootstrap.sh</code> creates the shared directories, repairs a folded <code>~/.local</code>, removes an empty <code>~/.emacs.d</code>, sets <code>pull.rebase</code> and <code>push.autoSetupRemote</code>, and stows <code>core shell bash zsh tmux emacs</code>, plus <code>ghostty ccstatusline</code> on macOS. Pass package names to stow only those.</p>
+  <p><code>bootstrap.sh</code> creates the shared directories, repairs a folded <code>~/.local</code>, removes an empty <code>~/.emacs.d</code>, sets <code>pull.rebase</code> and <code>push.autoSetupRemote</code>, and stows <code>core shell bash zsh tmux emacs ccstatusline</code>, plus <code>ghostty</code> on macOS. Pass package names to stow only those.</p>
   <p>If <code>git pull</code> refuses because of local edits, run <code>git stash</code> first and <code>git stash drop</code> afterwards. The usual culprit is a tool rewriting its own config file.</p>
   <p>On a Mac, follow up with the brew survey in <a href="#brew">brew</a>.</p>
 </section>
@@ -292,7 +292,7 @@ dots sync</code></pre>
   <h3>ghostty (macOS)</h3>
   <p>Nord, IosevkaTerm Nerd Font 16, left Option as Alt, huge scrollback. <kbd>Cmd</kbd>+<kbd>`</kbd> toggles the quick terminal from anywhere. See the <a href="https://ghostty.org/docs/config/reference">Ghostty config reference</a>.</p>
 
-  <h3>ccstatusline (macOS)</h3>
+  <h3>ccstatusline</h3>
   <p>The Claude Code status line: model, session and weekly usage, context percentage, git branch and changes, Nord colors. Installed as a global npm package, so <code>upd upgrade npm</code> updates it. It rewrites its own <code>settings.json</code> on version bumps; when that shows up, run <code>dots sync</code>. For the interactive editor, run <code>ccstatusline</code> in a terminal. See <a href="https://github.com/sirmalloc/ccstatusline">ccstatusline on GitHub</a>.</p>
 
   <h3>sublime</h3>

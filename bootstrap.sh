@@ -45,9 +45,9 @@ git config push.autoSetupRemote true
 if [ $# -gt 0 ]; then
   pkgs="$*"
 else
-  pkgs="core shell bash zsh tmux emacs"
+  pkgs="core shell bash zsh tmux emacs ccstatusline"
   case "$(uname -s)" in
-    Darwin) pkgs="$pkgs ghostty ccstatusline" ;;
+    Darwin) pkgs="$pkgs ghostty" ;;
   esac
 fi
 
